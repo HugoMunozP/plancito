@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:17-05:00",
+ "actualizado": "2026-12-07T19:32-05:00",
  "lugares": [
   {
    "nombre": "Excursión a Ica y Huacachina + Islas Ballestas en grupo reducido",
@@ -28,6 +28,19 @@
    "imagen_local": "img/cache/f3a66a1caa0a5e20.webp"
   },
   {
+   "nombre": "Excursión a Paracas y Huacachina",
+   "lugar": "Desde Lima",
+   "categoria": "Full day",
+   "tipo": "aire",
+   "precio": 254.73,
+   "calificacion": null,
+   "atributos": [],
+   "imagen": "https://www.civitatis.com/f/peru/lima/excursion-paracas-huacachina-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/excursion-paracas-huacachina/",
+   "fuente": "Civitatis",
+   "imagen_local": "img/cache/f5e35c62ee2470be.webp"
+  },
+  {
    "nombre": "Excursión a Pachacamac",
    "lugar": "Desde Lima",
    "categoria": "Full day",
@@ -45,26 +58,13 @@
    "lugar": "Desde Lima",
    "categoria": "Full day",
    "tipo": "aire",
-   "precio": 460.93,
+   "precio": 461.48,
    "calificacion": 4.9,
    "atributos": [],
    "imagen": "https://www.civitatis.com/f/peru/lima/tour-lima-completo-list.jpg",
    "url": "https://www.civitatis.com/es/lima/tour-lima-completo/",
    "fuente": "Civitatis",
    "imagen_local": "img/cache/b769eb8e5093bf89.webp"
-  },
-  {
-   "nombre": "Tour por la Lima colonial + Circuito Mágico del Agua",
-   "lugar": "Lima",
-   "categoria": "Tour",
-   "tipo": "cultural",
-   "precio": 185,
-   "calificacion": 4.8,
-   "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/tour-lima-colonial-circuito-magico-agua-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/tour-lima-colonial-circuito-magico-agua/",
-   "fuente": "Civitatis",
-   "imagen_local": "img/cache/57e4167025efe019.webp"
   },
   {
    "nombre": "Tour por Lima",
@@ -84,26 +84,13 @@
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 394.55,
+   "precio": 395.03,
    "calificacion": 4.65,
    "atributos": [],
    "imagen": "https://www.civitatis.com/f/peru/lima/tour-privado-lima-list.jpg",
    "url": "https://www.civitatis.com/es/lima/tour-privado-lima/",
    "fuente": "Civitatis",
    "imagen_local": "img/cache/f635406c61452784.webp"
-  },
-  {
-   "nombre": "Excursión a Paracas y Huacachina",
-   "lugar": "Desde Lima",
-   "categoria": "Full day",
-   "tipo": "aire",
-   "precio": 254.43,
-   "calificacion": null,
-   "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/excursion-paracas-huacachina-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/excursion-paracas-huacachina/",
-   "fuente": "Civitatis",
-   "imagen_local": "img/cache/f5e35c62ee2470be.webp"
   },
   {
    "nombre": "Tour por Miraflores y Huaca Pucllana",
@@ -119,6 +106,19 @@
    "imagen_local": "img/cache/fa9ad27214f1dc13.webp"
   },
   {
+   "nombre": "Tour por Callao y Fortaleza Real Felipe",
+   "lugar": "Lima",
+   "categoria": "Tour",
+   "tipo": "cultural",
+   "precio": 142.5,
+   "calificacion": null,
+   "atributos": [],
+   "imagen": "https://www.civitatis.com/f/peru/lima/tour-puerto-callao-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/tour-puerto-callao/",
+   "fuente": "Civitatis",
+   "imagen_local": "img/cache/0846bdbb0fdc594c.webp"
+  },
+  {
    "nombre": "Free tour por Barranco",
    "lugar": "Lima",
    "categoria": "Free tour",
@@ -132,17 +132,30 @@
    "imagen_local": "img/cache/6a1680360afccc2c.webp"
   },
   {
-   "nombre": "Tour panorámico por Lima + Entrada al convento de Santo Domingo",
+   "nombre": "Tour por la Lima colonial + Circuito Mágico del Agua",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 129.06,
-   "calificacion": 4.2,
+   "precio": 185,
+   "calificacion": 4.8,
    "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/tour-panoramico-lima-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/tour-panoramico-lima/",
+   "imagen": "https://www.civitatis.com/f/peru/lima/tour-lima-colonial-circuito-magico-agua-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/tour-lima-colonial-circuito-magico-agua/",
    "fuente": "Civitatis",
-   "imagen_local": "img/cache/0477b74c6b7d506f.webp"
+   "imagen_local": "img/cache/57e4167025efe019.webp"
+  },
+  {
+   "nombre": "Taller de ceviche en Lima",
+   "lugar": "Lima",
+   "categoria": "Tour",
+   "tipo": "cultural",
+   "precio": 166.13,
+   "calificacion": 4.75,
+   "atributos": [],
+   "imagen": "https://www.civitatis.com/f/peru/lima/taller-ceviche-lima-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/taller-ceviche-lima/",
+   "fuente": "Civitatis",
+   "imagen_local": "img/cache/3f287acd77eb82f1.webp"
   },
   {
    "nombre": "Excursión a Caral y Bandurria",
@@ -171,24 +184,24 @@
    "imagen_local": "img/cache/775d2670f5c15438.webp"
   },
   {
-   "nombre": "Taller de ceviche en Lima",
+   "nombre": "Tour panorámico por Lima + Entrada al convento de Santo Domingo",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 165.93,
-   "calificacion": 4.75,
+   "precio": 129.21,
+   "calificacion": 4.2,
    "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/taller-ceviche-lima-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/taller-ceviche-lima/",
+   "imagen": "https://www.civitatis.com/f/peru/lima/tour-panoramico-lima-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/tour-panoramico-lima/",
    "fuente": "Civitatis",
-   "imagen_local": "img/cache/3f287acd77eb82f1.webp"
+   "imagen_local": "img/cache/0477b74c6b7d506f.webp"
   },
   {
    "nombre": "Convento de Santo Domingo + Casa del Oidor o Museo Larco",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 162.24,
+   "precio": 162.44,
    "calificacion": 4.6,
    "atributos": [],
    "imagen": "https://www.civitatis.com/f/peru/lima/tour-convento-santo-domingo-museos-list.jpg",
@@ -197,24 +210,11 @@
    "imagen_local": "img/cache/c80150fe51f01450.webp"
   },
   {
-   "nombre": "Tour por Callao y Fortaleza Real Felipe",
-   "lugar": "Lima",
-   "categoria": "Tour",
-   "tipo": "cultural",
-   "precio": 142.5,
-   "calificacion": 4.45,
-   "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/tour-puerto-callao-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/tour-puerto-callao/",
-   "fuente": "Civitatis",
-   "imagen_local": "img/cache/0846bdbb0fdc594c.webp"
-  },
-  {
    "nombre": "Tour en bicicleta por San Isidro, Miraflores y Barranco",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 99.56,
+   "precio": 99.68,
    "calificacion": 4.6,
    "atributos": [],
    "imagen": "https://www.civitatis.com/f/peru/lima/tour-bicicleta-miraflores-list.jpg",
@@ -223,24 +223,24 @@
    "imagen_local": "img/cache/759500bd0b62575f.webp"
   },
   {
-   "nombre": "Taller de cocina peruana + Tour por un mercado local",
+   "nombre": "Tour por la Catedral de Lima, el Museo Larco y la Casa de Aliaga",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 255.65,
-   "calificacion": 4.8,
+   "precio": 228.89,
+   "calificacion": null,
    "atributos": [],
-   "imagen": "https://www.civitatis.com/f/peru/lima/tour-gastronomico-taller-cocina-list.jpg",
-   "url": "https://www.civitatis.com/es/lima/tour-gastronomico-taller-cocina/",
+   "imagen": "https://www.civitatis.com/f/peru/lima/catedral-lima-museo-larco-casa-aliaga-list.jpg",
+   "url": "https://www.civitatis.com/es/lima/catedral-lima-museo-larco-casa-aliaga/",
    "fuente": "Civitatis",
-   "imagen_local": "img/cache/e9538683a04d16ac.webp"
+   "imagen_local": "img/cache/92486b581d0abb20.webp"
   },
   {
    "nombre": "Visita al Museo Larco con cena",
    "lugar": "Lima",
    "categoria": "Tour",
    "tipo": "cultural",
-   "precio": 350.3,
+   "precio": 350.72,
    "calificacion": 4.2,
    "atributos": [],
    "imagen": "https://www.civitatis.com/f/peru/lima/tour-arqueologico-cena-list.jpg",
