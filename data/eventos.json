@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T00:03-05:00",
+ "actualizado": "2026-12-16T15:17-05:00",
  "eventos": [
   {
    "nombre": "Comedy Sessions en Luoxo Hotel",
@@ -198,20 +198,6 @@
    "imagen_local": "img/cache/f21b3f5c732068e8.webp"
   },
   {
-   "nombre": "Artrotheca en el Jockey Plaza",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "hora": "12:00 pm",
-   "lugar": "Jockey Plaza - Santiago de Surco",
-   "categoria": "Show",
-   "tipo": "cultural",
-   "precio": 17.9,
-   "imagen": "https://cdn.joinnus.com/user/5060753/WgMxSlnjmOyEwz3.webp",
-   "url": "https://www.joinnus.com/events/entertainment/lima-artrotheca-en-el-jockey-plaza-76042",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/7279a867491d74e5.webp"
-  },
-  {
    "nombre": "BAR CRAWL LIMA: RUTA DE BARES POR MIRAFLORES",
    "inicio": "2026-12-16",
    "fin": "2026-12-16",
@@ -252,20 +238,6 @@
    "url": "https://entradalibre.me/event/cada-color-sera-sentido-tocado/",
    "fuente": "EntradaLibre",
    "imagen_local": "img/cache/7f7dfc0edbcedce9.webp"
-  },
-  {
-   "nombre": "CITY TOUR PRIVADO EN LIMA - CATACUMBA DE SAN FRANCISCO 2026",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "hora": "10:00 am",
-   "lugar": "Lima",
-   "categoria": "Paseo",
-   "tipo": "aire",
-   "precio": 110,
-   "imagen": "https://cdn.joinnus.com/user/5060753/act695c3c524904e.jpg",
-   "url": "https://www.joinnus.com/events/trip-adventure/lima-city-tour-privado-en-lima-catacumba-de-san-francisco-2026-73781",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/8a9249b13f27b00e.webp"
   },
   {
    "nombre": "Conecta Edición Nuevos Coleccionistas",
@@ -350,20 +322,6 @@
    "url": "https://www.joinnus.com/events/stand-up/lima-el-tribunal-del-karma-77791",
    "fuente": "Joinnus",
    "imagen_local": "img/cache/224d1c15d917c5cf.webp"
-  },
-  {
-   "nombre": "Estacionamiento - Liga Peruana de Voley Betsson 2026-27",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "hora": "12:00 pm",
-   "lugar": "Lima",
-   "categoria": "Deporte",
-   "tipo": "aire",
-   "precio": 25,
-   "imagen": "https://cdn.joinnus.com/images/79868/main/6tVA2SSivOUBKlv.webp",
-   "url": "https://www.joinnus.com/events/sports/lima-estacionamiento-liga-peruana-de-voley-betsson-2026-27-79868",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/ba8919395b562865.webp"
   },
   {
    "nombre": "Exodus",
@@ -532,20 +490,6 @@
    "url": "https://entradalibre.me/event/la-via-de-la-mascara/",
    "fuente": "EntradaLibre",
    "imagen_local": "img/cache/7fc59c3548a7949f.webp"
-  },
-  {
-   "nombre": "Liga Peruana de Voley Betsson 2026-27",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "hora": "1:30 pm",
-   "lugar": "Lima",
-   "categoria": "Deporte",
-   "tipo": "aire",
-   "precio": 25,
-   "imagen": "https://cdn.joinnus.com/images/79816/main/P85YDq1bXnlFuHe.webp",
-   "url": "https://www.joinnus.com/events/sports/lima-liga-peruana-de-voley-betsson-202627-79816",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/68f484492afd7072.webp"
   },
   {
    "nombre": "Los Fantasmas de Charles Mamani",
@@ -758,20 +702,6 @@
    "imagen_local": "img/cache/546d8ab4ae084bab.webp"
   },
   {
-   "nombre": "Temporada de Fiestas | ¡Planes para Navidad y Año Nuevo!",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "hora": "9:00 am",
-   "lugar": "Estadio Nacional De Lima - Cercado de Lima",
-   "categoria": "Show",
-   "tipo": "cultural",
-   "precio": 10,
-   "imagen": "https://cdn.joinnus.com/images/81062/main/8x2MAzTluVAq8xl.webp",
-   "url": "https://www.joinnus.com/events/entertainment/lima-temporada-de-fiestas-planes-para-navidad-y-ano-nuevo-81062",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/cd36d5cbae5df738.webp"
-  },
-  {
    "nombre": "Una Mirada Británica: Kate Hepburn",
    "inicio": "2026-12-16",
    "fin": "2026-12-16",
@@ -828,6 +758,20 @@
    "imagen_local": "img/cache/fe28ef3e44a83539.webp"
   },
   {
+   "nombre": "Artrotheca en el Jockey Plaza",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "hora": "12:00 pm",
+   "lugar": "Jockey Plaza - Santiago de Surco",
+   "categoria": "Show",
+   "tipo": "cultural",
+   "precio": 17.9,
+   "imagen": "https://cdn.joinnus.com/user/5060753/WgMxSlnjmOyEwz3.webp",
+   "url": "https://www.joinnus.com/events/entertainment/lima-artrotheca-en-el-jockey-plaza-76042",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/7279a867491d74e5.webp"
+  },
+  {
    "nombre": "Bienvenido el Verano",
    "inicio": "2026-12-17",
    "fin": "2026-12-17",
@@ -856,6 +800,20 @@
    "imagen_local": "img/cache/bf4c77c456b1055a.webp"
   },
   {
+   "nombre": "CITY TOUR PRIVADO EN LIMA - CATACUMBA DE SAN FRANCISCO 2026",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "hora": "10:00 am",
+   "lugar": "Lima",
+   "categoria": "Paseo",
+   "tipo": "aire",
+   "precio": 110,
+   "imagen": "https://cdn.joinnus.com/user/5060753/act695c3c524904e.jpg",
+   "url": "https://www.joinnus.com/events/trip-adventure/lima-city-tour-privado-en-lima-catacumba-de-san-francisco-2026-73781",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/8a9249b13f27b00e.webp"
+  },
+  {
    "nombre": "CONCIERTO CHICHA POP CINT G LANZAMIENTO - JUE 17.12 | LE PARIS",
    "inicio": "2026-12-17",
    "fin": "2026-12-17",
@@ -877,7 +835,7 @@
    "lugar": "Centro Cultural Cafae-Se - San Isidro",
    "categoria": "Teatro",
    "tipo": "cultural",
-   "precio": 27,
+   "precio": 30,
    "imagen": "https://cdn.joinnus.com/images/80484/main/bJ2479G2g27TYTz.webp",
    "url": "https://www.joinnus.com/events/theater/lima-cuento-de-navidad-de-charles-dickens-80484",
    "fuente": "Joinnus",
@@ -1050,6 +1008,20 @@
    "url": "https://entradalibre.me/event/sentidos-del-aire-2/",
    "fuente": "EntradaLibre",
    "imagen_local": "img/cache/2162bb22daaa04eb.webp"
+  },
+  {
+   "nombre": "Temporada de Fiestas | ¡Planes para Navidad y Año Nuevo!",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "hora": "9:00 am",
+   "lugar": "Estadio Nacional De Lima - Cercado de Lima",
+   "categoria": "Show",
+   "tipo": "cultural",
+   "precio": 10,
+   "imagen": "https://cdn.joinnus.com/images/81062/main/8x2MAzTluVAq8xl.webp",
+   "url": "https://www.joinnus.com/events/entertainment/lima-temporada-de-fiestas-planes-para-navidad-y-ano-nuevo-81062",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/cd36d5cbae5df738.webp"
   },
   {
    "nombre": "Tiare en Lima",
@@ -1598,18 +1570,18 @@
    "imagen_local": "img/cache/30f750aae7ac1775.webp"
   },
   {
-   "nombre": "Jorge Begazo presenta \"Comedy Sessions\"",
+   "nombre": "La Hermandad de los Secretos",
    "inicio": "2026-12-19",
    "fin": "2026-12-19",
    "hora": "8:00 pm",
-   "lugar": "Hotel Luoxo Lima Golf San Isidro - San Isidro",
+   "lugar": "Enemys House - Barranco",
    "categoria": "Stand up",
    "tipo": "cultural",
-   "precio": 55,
-   "imagen": "https://cdn.joinnus.com/images/80932/main/TywHRnCu98sDHBJ.webp",
-   "url": "https://www.joinnus.com/events/stand-up/lima-jorge-begazo-presenta-comedy-sessions-80932",
+   "precio": 0,
+   "imagen": "https://cdn.joinnus.com/images/80820/main/8iyA5YSNok2Nsev.webp",
+   "url": "https://www.joinnus.com/events/stand-up/lima-la-hermandad-de-los-secretos-80820",
    "fuente": "Joinnus",
-   "imagen_local": "img/cache/3f6db9d6c0cfe31c.webp"
+   "imagen_local": "img/cache/17dcd4e734092586.webp"
   },
   {
    "nombre": "Maldita Navidad",
