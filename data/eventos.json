@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:16-05:00",
+ "actualizado": "2026-12-22T13:01-05:00",
  "eventos": [
   {
    "nombre": "Comedy Sessions en Luoxo Hotel",
@@ -58,202 +58,6 @@
    "imagen_local": "img/cache/4fff1607103fcfa0.webp"
   },
   {
-   "nombre": "7 Concurso De Narrativa Gráfica",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "10:00 am",
-   "lugar": "La Molina",
-   "categoria": "Comic",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/11/261017COEXLAM7CO.jpg",
-   "url": "https://entradalibre.me/event/7-concurso-de-narrativa-grafica/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/8664b83ffe2e949b.webp"
-  },
-  {
-   "nombre": "Biblioteca Nacional Del Perú",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "9:00 am",
-   "lugar": "San Borja",
-   "categoria": "Exposición",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/04/260327LIEXSANBIB.jpg",
-   "url": "https://entradalibre.me/event/biblioteca-nacional-del-peru/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/5e9a5ccd4e625bc6.webp"
-  },
-  {
-   "nombre": "DIVERTIDANZA EDICIÓN NAVIDEÑA",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "6:00 pm",
-   "lugar": "Teatro Del Centro De La Amistad Peruano China - Jesús María",
-   "categoria": "Teatro",
-   "tipo": "cultural",
-   "precio": 30,
-   "imagen": "https://cdn.joinnus.com/images/80689/main/iCj5MM9F3razmiU.webp",
-   "url": "https://www.joinnus.com/events/theater/lima-divertidanza-edicion-navidena-80689",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/6ccb349a4f19d334.webp"
-  },
-  {
-   "nombre": "El Apego - Fin de Año",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "8:00 pm",
-   "lugar": "Centro Cultural Ricardo Palma - Miraflores",
-   "categoria": "Teatro",
-   "tipo": "cultural",
-   "precio": 37.5,
-   "imagen": "https://cdn.joinnus.com/images/81096/main/FQUPKtm5DXP5HXp.webp",
-   "url": "https://www.joinnus.com/events/theater/lima-el-apego-fin-de-ano-81096",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/f63a1150bbd7c5c1.webp"
-  },
-  {
-   "nombre": "El Arte De Mirarnos",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "10:00 am",
-   "lugar": "Miraflores",
-   "categoria": "Exposición",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/10/261105FOEXMIRELA.jpg",
-   "url": "https://entradalibre.me/event/el-arte-de-mirarnos/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/76526b76d452fb2f.webp"
-  },
-  {
-   "nombre": "El Instante Antes",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "10:00 am",
-   "lugar": "Santiago de Surco",
-   "categoria": "Artes visuales",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/10/f770fe33-6c43-4254-a060-8e4241c87ed4.jpg",
-   "url": "https://entradalibre.me/event/el-instante-antes/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/9c317e6ca9684669.webp"
-  },
-  {
-   "nombre": "Expo 100: 100 Dibujos De 100 Cafeterías",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "8:00 am",
-   "lugar": "Barranco",
-   "categoria": "Dibujo",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/11/EXPO-100-AFICHE.png",
-   "url": "https://entradalibre.me/event/expo-100-100-dibujos-de-100-cafeterias/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/db7a54c5ddc6b3a8.webp"
-  },
-  {
-   "nombre": "Feria Arte Perú",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "12:00 pm",
-   "lugar": "Miraflores",
-   "categoria": "Diseño",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/12/261221DIFEMIRFER.jpg",
-   "url": "https://entradalibre.me/event/feria-arte-peru/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/f987772edbbfe876.webp"
-  },
-  {
-   "nombre": "Hola Fest",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "3:00 pm",
-   "lugar": "Jesús María",
-   "categoria": "Festival",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/11/261219MUFEJESHOL.jpg",
-   "url": "https://entradalibre.me/event/hola-fest-11/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/30f750aae7ac1775.webp"
-  },
-  {
-   "nombre": "La Industria Del Yo",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "9:00 am",
-   "lugar": "San Borja",
-   "categoria": "Exposición",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/11/Flyer-Exposicion-La-industria-del-YO-scaled.jpeg",
-   "url": "https://entradalibre.me/event/la-industria-del-yo-2/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/6d7c9623fc189788.webp"
-  },
-  {
-   "nombre": "Motion 7: 5 Years Of Joy",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "6:00 pm",
-   "lugar": "Auditorio Del Colegio Santa Ursula - San Isidro",
-   "categoria": "Show",
-   "tipo": "cultural",
-   "precio": 85,
-   "imagen": "https://cdn.joinnus.com/images/80613/main/nIGLIBG9Y7CqwnG.webp",
-   "url": "https://www.joinnus.com/events/entertainment/lima-motion-7-5-years-of-joy-80613",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/9a8723a400d34056.webp"
-  },
-  {
-   "nombre": "Renegando con las Profesoras: La Clausura",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "6:50 pm",
-   "lugar": "Lima Comedy Club - Miraflores",
-   "categoria": "Stand up",
-   "tipo": "cultural",
-   "precio": 35,
-   "imagen": "https://cdn.joinnus.com/images/80441/main/he7Y5t53xdvf3BT.webp",
-   "url": "https://www.joinnus.com/events/stand-up/lima-renegando-con-las-profesoras-la-clausura-80441",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/f9937234ab38dcc1.webp"
-  },
-  {
-   "nombre": "Ruraq Maki 20 Años",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "",
-   "lugar": "San Borja",
-   "categoria": "Artesanía",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/12/261211ARFESANRUR.png",
-   "url": "https://entradalibre.me/event/ruraq-maki-20-anos/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/e092ff356b4fc23c.webp"
-  },
-  {
-   "nombre": "Stabat Mater",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": "11:00 am",
-   "lugar": "Miraflores",
-   "categoria": "Exposición",
-   "tipo": "cultural",
-   "precio": 0,
-   "imagen": "https://entradalibre.me/wp-content/uploads/2026/11/261204PIEXMIRSTA.jpg",
-   "url": "https://entradalibre.me/event/stabat-mater/",
-   "fuente": "EntradaLibre",
-   "imagen_local": "img/cache/546d8ab4ae084bab.webp"
-  },
-  {
    "nombre": "Altares De Piedra Y Arena",
    "inicio": "2026-12-22",
    "fin": "2026-12-22",
@@ -268,20 +72,6 @@
    "imagen_local": "img/cache/f21b3f5c732068e8.webp"
   },
   {
-   "nombre": "Artrotheca en el Jockey Plaza",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "hora": "12:00 pm",
-   "lugar": "Jockey Plaza - Santiago de Surco",
-   "categoria": "Show",
-   "tipo": "cultural",
-   "precio": 17.9,
-   "imagen": "https://cdn.joinnus.com/user/5060753/WgMxSlnjmOyEwz3.webp",
-   "url": "https://www.joinnus.com/events/entertainment/lima-artrotheca-en-el-jockey-plaza-76042",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/7279a867491d74e5.webp"
-  },
-  {
    "nombre": "Attawalpa y Amigos Presentan",
    "inicio": "2026-12-22",
    "fin": "2026-12-22",
@@ -289,7 +79,7 @@
    "lugar": "La Noche De Barranco - Barranco",
    "categoria": "Concierto",
    "tipo": "cultural",
-   "precio": 20,
+   "precio": 30,
    "imagen": "https://cdn.joinnus.com/images/80435/main/02luFgqOClE9FyC.webp",
    "url": "https://www.joinnus.com/events/concerts/lima-attawalpa-y-amigos-presentan-80435",
    "fuente": "Joinnus",
@@ -322,6 +112,20 @@
    "url": "https://www.joinnus.com/events/theater/lima-clasicos-de-navidad-81116",
    "fuente": "Joinnus",
    "imagen_local": "img/cache/8c38be4dd92ad8ae.webp"
+  },
+  {
+   "nombre": "DIVERTIDANZA EDICIÓN NAVIDEÑA",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-22",
+   "hora": "6:00 pm",
+   "lugar": "Teatro Del Centro De La Amistad Peruano China - Jesús María",
+   "categoria": "Teatro",
+   "tipo": "cultural",
+   "precio": 30,
+   "imagen": "https://cdn.joinnus.com/images/80689/main/iCj5MM9F3razmiU.webp",
+   "url": "https://www.joinnus.com/events/theater/lima-divertidanza-edicion-navidena-80689",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/6ccb349a4f19d334.webp"
   },
   {
    "nombre": "Domo Geodésico De Realidad Virtual",
@@ -506,20 +310,6 @@
    "imagen_local": "img/cache/1059dc18e72e215d.webp"
   },
   {
-   "nombre": "Temporada de Fiestas | ¡Planes para Navidad y Año Nuevo!",
-   "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "hora": "9:00 am",
-   "lugar": "Estadio Nacional De Lima - Cercado de Lima",
-   "categoria": "Show",
-   "tipo": "cultural",
-   "precio": 10,
-   "imagen": "https://cdn.joinnus.com/images/81062/main/8x2MAzTluVAq8xl.webp",
-   "url": "https://www.joinnus.com/events/entertainment/lima-temporada-de-fiestas-planes-para-navidad-y-ano-nuevo-81062",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/cd36d5cbae5df738.webp"
-  },
-  {
    "nombre": "TOMA TU TOMATE stand-up comedy",
    "inicio": "2026-12-22",
    "fin": "2026-12-22",
@@ -560,6 +350,20 @@
    "url": "https://www.joinnus.com/events/stand-up/lima-y-uno-feliz-en-el-teatro-80304",
    "fuente": "Joinnus",
    "imagen_local": "img/cache/b3e83d1b0fee9fcb.webp"
+  },
+  {
+   "nombre": "Artrotheca en el Jockey Plaza",
+   "inicio": "2026-12-23",
+   "fin": "2026-12-23",
+   "hora": "12:00 pm",
+   "lugar": "Jockey Plaza - Santiago de Surco",
+   "categoria": "Show",
+   "tipo": "cultural",
+   "precio": 17.9,
+   "imagen": "https://cdn.joinnus.com/user/5060753/WgMxSlnjmOyEwz3.webp",
+   "url": "https://www.joinnus.com/events/entertainment/lima-artrotheca-en-el-jockey-plaza-76042",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/7279a867491d74e5.webp"
   },
   {
    "nombre": "BAR CRAWL LIMA: RUTA DE BARES POR MIRAFLORES",
@@ -714,20 +518,6 @@
    "url": "https://www.joinnus.com/events/theater/lima-obra-los-amigos-de-santa-claus-80163",
    "fuente": "Joinnus",
    "imagen_local": "img/cache/dbf0c641e5ec594c.webp"
-  },
-  {
-   "nombre": "Prueba Lari",
-   "inicio": "2026-12-24",
-   "fin": "2026-12-24",
-   "hora": "12:00 pm",
-   "lugar": "Espacio Nhn - Barranco",
-   "categoria": "Cultura",
-   "tipo": "cultural",
-   "precio": 2,
-   "imagen": "https://cdn.joinnus.com/images/81126/main/sunSHja71DtNOtT.webp",
-   "url": "https://www.joinnus.com/events/art-culture/lima-prueba-lari-81126",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/c146834e64bedc14.webp"
   },
   {
    "nombre": "Sentidos Del Aire",
@@ -1108,6 +898,20 @@
    "imagen_local": "img/cache/24c2ddfc679085b3.webp"
   },
   {
+   "nombre": "Renegando con los Psicólogos",
+   "inicio": "2026-12-27",
+   "fin": "2026-12-27",
+   "hora": "6:00 pm",
+   "lugar": "4Queens - Miraflores",
+   "categoria": "Stand up",
+   "tipo": "cultural",
+   "precio": 40,
+   "imagen": "https://cdn.joinnus.com/images/80772/main/UjwWZojnNhyyLNt.webp",
+   "url": "https://www.joinnus.com/events/stand-up/lima-renegando-con-los-psicologos-80772",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/670d58412f01f21c.webp"
+  },
+  {
    "nombre": "West Side Story",
    "inicio": "2026-12-29",
    "fin": "2026-12-29",
@@ -1284,10 +1088,10 @@
    "categoria": "Fiesta",
    "tipo": "bar",
    "precio": 55.57,
-   "imagen": "https://cdn.joinnus.com/images/81103/main/yZUo87PyZXDHwX9.webp",
+   "imagen": "https://cdn.joinnus.com/images/81103/main/7vZtVxxAH3Ddq2u.webp",
    "url": "https://www.joinnus.com/events/party/lima-pacifico-ano-nuevo-2027-barra-libre-2-escenarios-81103",
    "fuente": "Joinnus",
-   "imagen_local": "img/cache/e0f29ef0da8d5b65.webp"
+   "imagen_local": "img/cache/f13eb5c08dd715e8.webp"
   },
   {
    "nombre": "\"full Day Paracas e Ica desde Lima (salidas Diarias)\"",
@@ -1444,6 +1248,34 @@
    "imagen_local": "img/cache/b9786d467950b605.webp"
   },
   {
+   "nombre": "DIARIOS DE GUSTAVO \"la vida detrás del genio\"",
+   "inicio": "2027-01-15",
+   "fin": "2027-01-15",
+   "hora": "8:00 pm",
+   "lugar": "Nuevo Teatro Julieta - Miraflores",
+   "categoria": "Teatro",
+   "tipo": "cultural",
+   "precio": 30,
+   "imagen": "https://cdn.joinnus.com/images/81042/main/CKqLTNuigD2WsFf.webp",
+   "url": "https://www.joinnus.com/events/theater/lima-diarios-de-gustavo-la-vida-detras-del-genio-81042",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/76927fcb3c1cc130.webp"
+  },
+  {
+   "nombre": "MI MARIDO ES UN PERRO",
+   "inicio": "2027-01-15",
+   "fin": "2027-01-15",
+   "hora": "8:00 pm",
+   "lugar": "Teatro Barranco 2.0 - Barranco",
+   "categoria": "Teatro",
+   "tipo": "cultural",
+   "precio": 35,
+   "imagen": "https://cdn.joinnus.com/images/80948/main/5NqpeJGKziQVQOF.webp",
+   "url": "https://www.joinnus.com/events/theater/lima-mi-marido-es-un-perro-80948",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/e7b5ae3b7028be9a.webp"
+  },
+  {
    "nombre": "Miradas En El Camino",
    "inicio": "2027-01-15",
    "fin": "2027-01-15",
@@ -1514,6 +1346,34 @@
    "imagen_local": "img/cache/66815d9da0f2b31c.webp"
   },
   {
+   "nombre": "Construyendo Tus Personajes - Taller de Ilustración",
+   "inicio": "2027-01-19",
+   "fin": "2027-01-19",
+   "hora": "10:30 am",
+   "lugar": "Biblioteca Icpna Miraflores - Miraflores",
+   "categoria": "Cultura",
+   "tipo": "cultural",
+   "precio": 180,
+   "imagen": "https://cdn.joinnus.com/images/81347/main/VRgfrz29OIroYYU.webp",
+   "url": "https://www.joinnus.com/events/art-culture/lima-construyendo-tus-personajes-taller-de-ilustracion-81347",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/ce9d9d9a125929f6.webp"
+  },
+  {
+   "nombre": "Crea Tu Superhéroe - Taller de Comics",
+   "inicio": "2027-01-20",
+   "fin": "2027-01-20",
+   "hora": "10:30 am",
+   "lugar": "Lima",
+   "categoria": "Cultura",
+   "tipo": "cultural",
+   "precio": 180,
+   "imagen": "https://cdn.joinnus.com/images/81346/main/NfWs3obwicR4bZJ.webp",
+   "url": "https://www.joinnus.com/events/art-culture/lima-crea-tu-superheroe-taller-de-comics-81346",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/698b62449f71b089.webp"
+  },
+  {
    "nombre": "ELBA JULIA FILOMENA (TEATRO NOS)",
    "inicio": "2027-01-20",
    "fin": "2027-01-20",
@@ -1542,7 +1402,7 @@
    "imagen_local": "img/cache/f83e2dd8a25d4a52.webp"
   },
   {
-   "nombre": "Taller de Danza y Cajón Afroperuano para Niños",
+   "nombre": "Taller de Danza y Cajón Afroperuano",
    "inicio": "2027-01-21",
    "fin": "2027-01-21",
    "hora": "10:30 am",
@@ -1550,10 +1410,10 @@
    "categoria": "Cultura",
    "tipo": "cultural",
    "precio": 180,
-   "imagen": "https://cdn.joinnus.com/images/81339/main/O5OWsHBD9aL5OPJ.webp",
-   "url": "https://www.joinnus.com/events/art-culture/lima-taller-de-danza-y-cajon-afroperuano-para-ninos-81339",
+   "imagen": "https://cdn.joinnus.com/images/81348/main/EZUyr5Yy7DxdlO9.webp",
+   "url": "https://www.joinnus.com/events/art-culture/lima-taller-de-danza-y-cajon-afroperuano-81348",
    "fuente": "Joinnus",
-   "imagen_local": "img/cache/dad406cf3f016eab.webp"
+   "imagen_local": "img/cache/ba4ee5a010426e43.webp"
   },
   {
    "nombre": "Los Hombres no Lloran - Una Comedia Musical",
@@ -1596,6 +1456,20 @@
    "url": "https://teleticket.com.pe/evento/annette-moreno-en-lima-un-angel-llora-tour-25-anios-auditorio-revival",
    "fuente": "Teleticket",
    "imagen_local": "img/cache/772dbaad97ea9656.webp"
+  },
+  {
+   "nombre": "Mambo By Ladies Latinas",
+   "inicio": "2027-01-30",
+   "fin": "2027-01-30",
+   "hora": "7:00 pm",
+   "lugar": "Teatro Municipal De Surco - Santiago de Surco",
+   "categoria": "Cultura",
+   "tipo": "cultural",
+   "precio": 40,
+   "imagen": "https://cdn.joinnus.com/images/81362/main/NViTnPAEB5lk4w1.webp",
+   "url": "https://www.joinnus.com/events/art-culture/lima-mambo-by-ladies-latinas-81362",
+   "fuente": "Joinnus",
+   "imagen_local": "img/cache/650744db39d0fd50.webp"
   },
   {
    "nombre": "Recital Studio Ghibli - Ecos de un Mundo Mágico",
@@ -1652,34 +1526,6 @@
    "url": "https://teleticket.com.pe/evento/chiquiwilo-el-comediante",
    "fuente": "Teleticket",
    "imagen_local": "img/cache/fd456a5526ef5e45.webp"
-  },
-  {
-   "nombre": "Demian The Rat Probando Quesito en Lima",
-   "inicio": "2027-02-06",
-   "fin": "2027-02-06",
-   "hora": "8:00 pm",
-   "lugar": "La Estación De Barranco - Barranco",
-   "categoria": "Cultura",
-   "tipo": "cultural",
-   "precio": 60,
-   "imagen": "https://cdn.joinnus.com/images/80891/main/mee5nExOrRMea0R.webp",
-   "url": "https://www.joinnus.com/events/art-culture/lima-demian-the-rat-probando-quesito-en-lima-80891",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/235c145e4f5c8e92.webp"
-  },
-  {
-   "nombre": "ATAQUEMOS En Lima Banda Completa",
-   "inicio": "2027-02-07",
-   "fin": "2027-02-07",
-   "hora": "7:00 pm",
-   "lugar": "Yield Rock - Cercado de Lima",
-   "categoria": "Cultura",
-   "tipo": "cultural",
-   "precio": 89,
-   "imagen": "https://cdn.joinnus.com/images/80533/main/TjF2Grip8jW4p2f.webp",
-   "url": "https://www.joinnus.com/events/art-culture/lima-ataquemos-en-lima-banda-completa-80533",
-   "fuente": "Joinnus",
-   "imagen_local": "img/cache/485d98a8621338b8.webp"
   },
   {
    "nombre": "Concierto al Amor",
